@@ -69,37 +69,52 @@ for (let i = 0; i <= 4; i++ ){
     console.log(names2[i])
 }
 const colors3 = ["red", "blue", "green", "yellow"];
-for (let i = 0; i <= 4; i++ ){
+for (let i = 0; i <= 0; i++ ){
     console.log(colors3[i])
 }
 const fruits4 = ["apple", "banana", "orange", "grape"];
-for (let i = 0; i <= 4; i++ ){
+for (let i = 3; i <= 4; i++ ){
     console.log(fruits4[i])
 }
-const numbers5 = [5, 12, 8, 20, 3];
-for (let i = 0; i <= 4; i++ ){
-    console.log(numbers5[i])
-}
+
+
+console.log(num)
+
 const numbers6 = [5, 12, 8, 3, 20, 7];
-for (let i = 0; i <= 4; i++ ){
-    console.log(numbers6[i])
-}
+numbers6.forEach(num => {
+  if (num % 2 === 0) {
+    console.log(num);
+  }
+});
+
 const scores7 = [45, 80, 67, 30, 95, 55];
-for (let i = 0; i <= 4; i++ ){
-    console.log(scores7[i])
-}
+scores7.forEach(score => {
+  if (score >= 60) {
+    console.log(score);
+  }
+});
+
 
 const scores8 = [45, 80, 67, 30, 95, 55];
-for (let i = 0; i <= 4; i++ ){
-    console.log(scores8[i])
+let total = 0;
+for (let i = 0; i < scores8.length; i++) {
+  if (scores8[i] >= 60) {
+  total += 1;
+  }
 }
+console.log(total);
+
 
 const numbers9 = [5, 10, 15, 20];
+let total = 0;
+for (let i = 0; i < 4; i++ ){
+total += numbers9[i]
+}
 
-for (let i = 0; i <= 4; i++ ){
-    console.log(numbers9[i])
-} 
+console.log(total);
+
 const numbers10 = [5, 12, 8, 3, 20, 7];
-for (let i = 0; i <= 5; i++ ){
+for (let i = 3; i <= 3; i++ ){
 console.log(numbers10[i])
 }
+
